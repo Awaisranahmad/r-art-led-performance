@@ -47,6 +47,9 @@
        (lib/services/usb_service.dart). Loaded before the app so
        window.rartSerial exists when Flutter starts. -->
   <script src="rart_serial.js" defer></script>
+  <!-- Web Bluetooth shim for BLE transfer (firmware v2.5,
+       lib/services/ble_service.dart). window.rartBle. -->
+  <script src="rart_ble.js" defer></script>
 </head>
 <body>
   <!--
